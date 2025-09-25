@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Estimate the product: 67 × 43",
+    "options": ["2500", "2800", "3000", "3200"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Estimate: 299 × 5",
+    "options": ["1300", "1400", "1500", "1600"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Estimate: 765 ÷ 25",
+    "options": ["30", "35", "40", "45"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Estimate the quotient: 512 ÷ 8",
+    "options": ["50", "60", "70", "80"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A notebook costs $48, and you buy 7. Estimate the total cost.",
+    "options": ["$300", "$325", "$350", "$400"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "A box has 48 pencils. There are 7 such boxes. Estimate the total pencils.<br><img width='40%' src='./question/15.png'/>",
+    "options": ["300", "325", "350", "400"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A bus carries 56 passengers. There are 9 buses. Estimate the total passengers.<br><img width='45%' src='./question/16.png'/>",
+    "options": ["450", "500", "550", "600"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "A farmer packs 125 apples in each basket. He has 18 baskets. Estimate the total apples.<br><img width='45%' src='./question/17.png'/>",
+    "options": ["2000", "2100", "2200", "2400"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": "A class has 47 books on each shelf. There are 12 shelves. Estimate the total books.<br><img width='40%' src='./question/18.png'/>",
+    "options": ["500", "550", "600", "650"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "A jar has 89 candies. 12 children share them equally. Estimate how many candies each child gets.<br><img width='40%' src='./question/19.png'/>",
+    "options": ["7", "8", "9", "10"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "The rope is 198 cm long. It is cut into 9 equal parts. Estimate the length of each part.<br><img width='45%' src='./question/20.png'/>",
+    "options": ["20 cm", "21 cm", "22 cm", "23 cm"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "A farmer harvested 189 watermelons. He sells them in groups of 25. Estimate how many groups.<br><img width='45%' src='./question/21.png'/>",
+    "options": ["7", "8", "9", "10"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "The library has 782 books. Each shelf holds 39 books. Estimate the number of shelves.<br><img width='40%' src='./question/22.png'/>",
+    "options": ["18", "19", "20", "21"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "A shop sells 246 oranges. They are packed in bags of 24. Estimate the number of bags.<br><img width='40%' src='./question/23.png'/>",
+    "options": ["9", "10", "11", "12"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "A company prints 119 pages each hour. Estimate the total in 23 hours.<br><img width='40%' src='./question/24.png'/>",
+    "options": ["2500", "2600", "2700", "2800"],
+    "correct": 0
+  }
+]
